@@ -85,7 +85,7 @@ Everything marked **YOU** is written by you, by hand, then reviewed with Claude.
 ## 4. Setup (do this first, about 1.5 hours)
 
 1. **Git + GitHub:** follow `GITHUB_GUIDE.md` Parts 1–4: install Git, create the repo, clone it to your laptop and make your first commit (this README, `requirements.txt`, `.gitignore`).
-2. **Python:** you have Python 3.9, which no longer gets updates. Install **Python 3.12** from python.org (tick "Add python.exe to PATH"), then in a terminal inside your repo folder run:
+2. **Python:** you have Python 3.9, which no longer gets updates. Install **Python 3.14** from python.org (tick "Add python.exe to PATH"), then in a terminal inside your repo folder run:
    ```powershell
    python -m pip install -r requirements.txt
    ```
