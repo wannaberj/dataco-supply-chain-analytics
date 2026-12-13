@@ -35,3 +35,6 @@ Thumbs.db
 desktop.ini
 # Temporary lock files Office creates while a deck/workbook is open
 ~$*
+# Archives and unfinished browser downloads
+*.zip
+*.crdownload
