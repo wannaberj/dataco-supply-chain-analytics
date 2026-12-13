@@ -1,0 +1,23 @@
+# Core data work
+pandas>=2.2
+numpy>=1.26
+sqlalchemy>=2.0
+pymysql>=1.1
+python-dotenv>=1.0
+
+# Notebooks in VS Code
+ipykernel>=6.29
+
+# Charts
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# Statistics
+scipy>=1.12
+statsmodels>=0.14
+
+# Machine learning
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45

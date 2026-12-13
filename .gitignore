@@ -1,0 +1,37 @@
+# ------------------------------------------------------------
+# .gitignore: files Git must never track or upload
+# ------------------------------------------------------------
+
+# --- Data -----------------------------------------------------
+# Raw and processed data stay on this laptop only. The DataCo CSV
+# is ~95 MB (GitHub blocks files over 100 MB), and code repos link
+# to the data source (see README) instead of storing the data.
+data/
+# Safety net: catch data exports saved anywhere else by mistake
+*.csv
+*.xlsx
+*.xls
+
+# --- Secrets --------------------------------------------------
+# Holds the MySQL password from week 3 onwards. Must NEVER be pushed.
+.env
+
+# --- Python clutter -------------------------------------------
+# Auto-generated caches: not your work, just noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments: thousands of library files that anyone
+# can reinstall with: pip install -r requirements.txt
+.venv/
+venv/
+
+# --- Editor and OS clutter ------------------------------------
+# Personal VS Code settings, not project content
+.vscode/
+# Hidden files Windows creates in folders
+Thumbs.db
+desktop.ini
+# Temporary lock files Office creates while a deck/workbook is open
+~$*
